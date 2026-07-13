@@ -65,5 +65,8 @@ public class TravelTree {
        System.out.print("\n\nPostorder Traversal:");
        Postorder(tree, size, 0);
        sc.close();
+
+
+       
     }
 }

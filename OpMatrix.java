@@ -77,7 +77,7 @@ public static void Checksymmetric(int mat[][],int rows){
 
     }
     if(symmetric){
-        System.out.println("This is A Symmetric matrix")
+        System.out.println("This is A Symmetric matrix");
     }
 }
 
