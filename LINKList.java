@@ -22,7 +22,7 @@ public class LINKList{
         // Corner case
         if (head == null) {
             head = newnode;
-            size++
+            size++;
             return;
             
         }
